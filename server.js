@@ -2,21 +2,22 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const PORT = 3000;
-let status = 200;
 const routes = {
-    '/': 'index.html',
-    '/about': 'about.html',
-    '/contact': 'contact.html',
-    '/404': '404.html',
+    '/': 'views/index.html',
+    '/about': 'views/about.html',
+    '/contact': 'views/contact.html',
+    '/404': 'views/404.html',
     '/style.css': 'public/style.css'
 };
 
 const server = http.createServer((req, res) => {
-    let filepath = routes[req.url];
+    const urlPath = req.url.split('?')[0];
+    let filepath = routes[urlPath]
+    let status = 200;
     let type ='text/html';
     if (!filepath){
         filepath = 'views/404.html';
-        status = 400;
+        status = 404;
     }
     if (filepath.endsWith('.css')){
         type = 'text/css';
@@ -29,6 +30,8 @@ const server = http.createServer((req, res) => {
         }
         res.writeHead(status, {'Content-Type': type});
         res.end(data)
-    });;
-server.listen(PORT, ()=> 
-    console.log(`Server is running on http://localhost:${PORT}`))});
+    });
+});
+server.listen(PORT, ()=> {
+    console.log(`Server is running on http://localhost:${PORT}`);
+});

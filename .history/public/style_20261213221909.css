@@ -1,0 +1,15 @@
+.all {
+ display: flex;
+  justify-content: center; /* ставит блок по центру по горизонтали */
+  align-items: center;     /* ставит блок по центру по вертикали */
+  min-height: 100vh;       /* растягивает страницу на всю высоту экрана */
+  margin: 0;
+}
+.about {
+    text-align: center;
+    place-items: center;
+    background-color: ghostwhite;
+    padding: 20px 30px;
+    border-radius: 10px;
+    justify-content: center;
+}

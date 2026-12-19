@@ -1,14 +1,24 @@
 {
-  "name": "web(back)_project",
+  "name": "dst-project",
   "version": "1.0.0",
-  "description": "",
-  "main": "server.js",
+  "description": "DST - Design Style Text",
+  "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node server.js"
+    "start": "node app.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ramazanov1997/web-backend-.git"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ramazanov1997/web-backend-/issues"
+  },
+  "homepage": "https://github.com/Ramazanov1997/web-backend-#readme"
 }

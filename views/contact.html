@@ -1,23 +1,32 @@
+<!DOCTYPE html>
 <html>
     <head>
         <meta charset="UTF-8">
         <link rel="stylesheet" href="/style.css">
-            <title>Contact</title>
+        <title>Contact</title>
     </head>
-    <body class="">
+    <body>
         <nav>
             <a href="/">Home</a>
             <a href="/about">About</a>
             <a href="/contact">Contact</a>
         </nav>
         <div class="all">
-            <div class ="about">
-                <h1>Our contact</h1>
-                <h2>1)Email</h2>
+            <div class="about">
+                <h1>Contact us</h1>
+                <h2>Email</h2>
                 <p>momirkhan065@gmail.com and ramazanovmadiar829@gmail.com</p>
-                <h2>Github</h2>
+                <h2>GitHub</h2>
                 <p><a href="https://github.com/MirasOmirkhan">MirasOmirkhan</a></p>
                 <p><a href="https://github.com/ramazanov1997">Ramazanov1997</a></p>
+                <h2>Send a message</h2>
+                <form method="POST" action="/contact" class="form">
+                    <label>Name <input type="text" name="name" required></label>
+                    <label>Email <input type="email" name="email" required></label>
+                    <label>Message <textarea name="message" rows="5" required></textarea></label>
+                    <button type="submit">Submit</button>
+                </form>
             </div>
         </div>
+    </body>
 </html>

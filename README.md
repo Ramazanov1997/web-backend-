@@ -1,14 +1,34 @@
-Project name DST(design style text).In this project, we want to create a website where you can edit text to suit your own taste and style. Members Ramazanov Madiyar and Omirkhan Miras(IT-2506).  Install and run instructions: 
-1: Install Node.js
-1.  Visit the Node.js official website.
-2.  Download and install the LTS (Long Term Support) version for your operating system.
-3.  Verify the installation by running the following commands in your terminal:
-node -v
-npm -v
-o  node -v should return the installed Node.js version.
-o  npm -v should return the installed npm version.
-2: Open zip.file and open Github URL
-3: Run the server: open console and write " node server.js"
-List of routes: About, Index, Contact , 404
-Statement of AI:
-using Claude for checking code and code fix in server.js - fixes(fs and routes)
+List of routes:
+
+  Home page 
+ /about | About the team and project 
+/contact | Contact page with message form 
+ /contact | Saves a message to data/messages.json (400 if fields are missing) 
+ /search?q=text | Shows the query value (400 if q is missing) 
+ /item/:id | Shows the route parameter id 
+ any other | 404 page 
+Project Structures :
+project-root/
+├── public/style.css
+├── views/index.html, about.html, contact.html, 404.html
+├── routes/          route definitions
+├── controllers/     handler functions
+├── middleware/logger.js
+├── data/messages.json
+├── app.js
+├── package.json
+└── README.md
+
+Run instruction :
+Open terminal and write
+1)npm install
+2) npm start
+After open http://localhost:3000
+
+Members :
+1) Ramazanov Madiyar (views,routes,public,data)
+
+2) Omirkhan Miras(middleware,app.js,controllers)
+
+
+statement on the use of AI tools: checking code and find our mistake on code

@@ -12,3 +12,17 @@
     border-radius: 10px;
     justify-content: center;
 }
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+    margin: 0 auto;
+    text-align: left;
+}
+.form input,
+.form textarea,
+.form button {
+    padding: 8px;
+    font: inherit;
+}
